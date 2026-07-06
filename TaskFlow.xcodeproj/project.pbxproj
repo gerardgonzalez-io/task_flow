@@ -9,11 +9,18 @@
 /* Begin PBXBuildFile section */
 		FD2E1FAC2FFBF2C30099C118 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FD2E1FA82FFBF2C30099C118 /* Assets.xcassets */; };
 		FD2E1FAD2FFBF2C30099C118 /* TaskFlowApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD2E1FAA2FFBF2C30099C118 /* TaskFlowApp.swift */; };
-		FD2E1FAE2FFBF2C30099C118 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD2E1FA92FFBF2C30099C118 /* ContentView.swift */; };
+		FD2E1FAE2FFBF2C30099C118 /* TaskListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD2E1FA92FFBF2C30099C118 /* TaskListView.swift */; };
 		FD2E1FB12FFBF2D70099C118 /* TaskFlowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD2E1FAF2FFBF2D70099C118 /* TaskFlowTests.swift */; };
 		FD2E1FB52FFBF2EB0099C118 /* TaskFlowUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD2E1FB32FFBF2EB0099C118 /* TaskFlowUITestsLaunchTests.swift */; };
 		FD2E1FB62FFBF2EB0099C118 /* TaskFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD2E1FB22FFBF2EB0099C118 /* TaskFlowUITests.swift */; };
 		FD2E1FBB2FFBF3650099C118 /* Documentation.docc in Sources */ = {isa = PBXBuildFile; fileRef = FD2E1FBA2FFBF3650099C118 /* Documentation.docc */; };
+		FD2E1FBD2FFBFA2B0099C118 /* Tasks.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD2E1FBC2FFBFA2B0099C118 /* Tasks.swift */; };
+		FD2E1FBF2FFBFBBD0099C118 /* DataContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD2E1FBE2FFBFBBD0099C118 /* DataContainer.swift */; };
+		FD2E1FC12FFC15BF0099C118 /* TaskDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD2E1FC02FFC15BF0099C118 /* TaskDetailView.swift */; };
+		FD2E1FC32FFC16A90099C118 /* TaskStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD2E1FC22FFC16A80099C118 /* TaskStatus.swift */; };
+		FD2E1FC52FFC16A90099C118 /* TaskPriority.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD2E1FC42FFC16A90099C118 /* TaskPriority.swift */; };
+		FD2E1FC72FFC16AB0099C118 /* TaskSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD2E1FC62FFC16AB0099C118 /* TaskSource.swift */; };
+		FD2E1FC92FFC1A5F0099C118 /* TaskEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD2E1FC82FFC1A5F0099C118 /* TaskEntryView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -38,12 +45,19 @@
 		FD2E1F8B2FFBF2720099C118 /* TaskFlowTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TaskFlowTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		FD2E1F952FFBF2720099C118 /* TaskFlowUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TaskFlowUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		FD2E1FA82FFBF2C30099C118 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		FD2E1FA92FFBF2C30099C118 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		FD2E1FA92FFBF2C30099C118 /* TaskListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskListView.swift; sourceTree = "<group>"; };
 		FD2E1FAA2FFBF2C30099C118 /* TaskFlowApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskFlowApp.swift; sourceTree = "<group>"; };
 		FD2E1FAF2FFBF2D70099C118 /* TaskFlowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskFlowTests.swift; sourceTree = "<group>"; };
 		FD2E1FB22FFBF2EB0099C118 /* TaskFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskFlowUITests.swift; sourceTree = "<group>"; };
 		FD2E1FB32FFBF2EB0099C118 /* TaskFlowUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskFlowUITestsLaunchTests.swift; sourceTree = "<group>"; };
 		FD2E1FBA2FFBF3650099C118 /* Documentation.docc */ = {isa = PBXFileReference; lastKnownFileType = folder.documentationcatalog; path = Documentation.docc; sourceTree = "<group>"; };
+		FD2E1FBC2FFBFA2B0099C118 /* Tasks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tasks.swift; sourceTree = "<group>"; };
+		FD2E1FBE2FFBFBBD0099C118 /* DataContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataContainer.swift; sourceTree = "<group>"; };
+		FD2E1FC02FFC15BF0099C118 /* TaskDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskDetailView.swift; sourceTree = "<group>"; };
+		FD2E1FC22FFC16A80099C118 /* TaskStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskStatus.swift; sourceTree = "<group>"; };
+		FD2E1FC42FFC16A90099C118 /* TaskPriority.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskPriority.swift; sourceTree = "<group>"; };
+		FD2E1FC62FFC16AB0099C118 /* TaskSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskSource.swift; sourceTree = "<group>"; };
+		FD2E1FC82FFC1A5F0099C118 /* TaskEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskEntryView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -124,6 +138,10 @@
 		FD2E1FB72FFBF2FC0099C118 /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				FD2E1FBC2FFBFA2B0099C118 /* Tasks.swift */,
+				FD2E1FC22FFC16A80099C118 /* TaskStatus.swift */,
+				FD2E1FC42FFC16A90099C118 /* TaskPriority.swift */,
+				FD2E1FC62FFC16AB0099C118 /* TaskSource.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -131,6 +149,7 @@
 		FD2E1FB82FFBF3020099C118 /* Logic */ = {
 			isa = PBXGroup;
 			children = (
+				FD2E1FBE2FFBFBBD0099C118 /* DataContainer.swift */,
 			);
 			path = Logic;
 			sourceTree = "<group>";
@@ -138,7 +157,9 @@
 		FD2E1FB92FFBF3080099C118 /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				FD2E1FA92FFBF2C30099C118 /* ContentView.swift */,
+				FD2E1FA92FFBF2C30099C118 /* TaskListView.swift */,
+				FD2E1FC02FFC15BF0099C118 /* TaskDetailView.swift */,
+				FD2E1FC82FFC1A5F0099C118 /* TaskEntryView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -279,9 +300,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FD2E1FBD2FFBFA2B0099C118 /* Tasks.swift in Sources */,
+				FD2E1FC72FFC16AB0099C118 /* TaskSource.swift in Sources */,
+				FD2E1FBF2FFBFBBD0099C118 /* DataContainer.swift in Sources */,
+				FD2E1FC52FFC16A90099C118 /* TaskPriority.swift in Sources */,
+				FD2E1FC92FFC1A5F0099C118 /* TaskEntryView.swift in Sources */,
+				FD2E1FC12FFC15BF0099C118 /* TaskDetailView.swift in Sources */,
+				FD2E1FC32FFC16A90099C118 /* TaskStatus.swift in Sources */,
 				FD2E1FAD2FFBF2C30099C118 /* TaskFlowApp.swift in Sources */,
 				FD2E1FBB2FFBF3650099C118 /* Documentation.docc in Sources */,
-				FD2E1FAE2FFBF2C30099C118 /* ContentView.swift in Sources */,
+				FD2E1FAE2FFBF2C30099C118 /* TaskListView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
