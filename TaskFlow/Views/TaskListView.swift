@@ -63,6 +63,21 @@ struct TaskListView: View
                         {
                             taskRow(task)
                         }
+                        .swipeActions(edge: .leading, allowsFullSwipe: true)
+                        {
+                            if task.status != .completed
+                            {
+                                Button
+                                {
+                                    completeTask(task)
+                                }
+                                label:
+                                {
+                                    Label("Complete", systemImage: "checkmark.circle")
+                                }
+                                .tint(.green)
+                            }
+                        }
                         .swipeActions
                         {
                             Button(role: .destructive)
@@ -140,6 +155,18 @@ struct TaskListView: View
                 .foregroundStyle(.secondary)
         }
         .padding(.vertical, 4)
+    }
+
+    private func completeTask(_ task: TaskItem)
+    {
+        task.markCompleted()
+
+        do
+        {
+            try modelContext.save()
+        }
+        catch
+        {}
     }
 
     private func deleteTask(_ task: TaskItem)

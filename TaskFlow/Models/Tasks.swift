@@ -49,6 +49,13 @@ final class TaskItem
         self.completedAt = completedAt
         self.source = source
     }
+
+    func markCompleted(on date: Date = .now)
+    {
+        status = .completed
+        completedAt = date
+        updatedAt = date
+    }
 }
 
 extension TaskItem

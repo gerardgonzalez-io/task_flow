@@ -5,10 +5,13 @@
 //  Created by Adolfo Gerard Montilla Gonzalez on 06-07-26.
 //
 
+import SwiftData
 import SwiftUI
 
 struct TaskDetailView: View
 {
+    @Environment(\.modelContext) private var modelContext
+
     let task: TaskItem
 
     var body: some View
@@ -18,6 +21,7 @@ struct TaskDetailView: View
             VStack(alignment: .leading, spacing: 20)
             {
                 headerCard
+                completionCard
                 notesCard
                 scheduleCard
                 metadataCard
@@ -27,6 +31,24 @@ struct TaskDetailView: View
         .background(Color(.systemGroupedBackground))
         .navigationTitle("Task Details")
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar
+        {
+            if task.status != .completed
+            {
+                ToolbarItem(placement: .topBarTrailing)
+                {
+                    Button
+                    {
+                        completeTask()
+                    }
+                    label:
+                    {
+                        Image(systemName: "checkmark.circle")
+                    }
+                    .accessibilityLabel("Complete Task")
+                }
+            }
+        }
     }
 
     private var headerCard: some View
@@ -40,10 +62,6 @@ struct TaskDetailView: View
                     Text(task.title)
                         .font(.largeTitle.weight(.bold))
                         .foregroundStyle(.primary)
-
-                    Text(task.source.displayName)
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
                 }
 
                 HStack(spacing: 12)
@@ -63,6 +81,40 @@ struct TaskDetailView: View
                     )
                 }
             }
+        }
+    }
+
+    private var completionCard: some View
+    {
+        glassCard
+        {
+            HStack(spacing: 14)
+            {
+                Image(systemName: task.status == .completed ? "checkmark.seal.fill" : "circle")
+                    .font(.title2.weight(.semibold))
+                    .foregroundStyle(task.status == .completed ? .green : .secondary)
+                    .frame(width: 36, height: 36)
+
+                VStack(alignment: .leading, spacing: 4)
+                {
+                    Text(task.status == .completed ? "Completed" : "Ready to Complete")
+                        .font(.headline)
+
+                    Text(task.status == .completed ? "This task is already marked as done." : "Tap this card when the work is finished.")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                }
+            }
+            .contentShape(Rectangle())
+            .onTapGesture
+            {
+                if task.status != .completed
+                {
+                    completeTask()
+                }
+            }
+            .accessibilityAddTraits(task.status == .completed ? [] : .isButton)
+            .accessibilityHint(task.status == .completed ? "" : "Marks this task as completed")
         }
     }
 
@@ -206,6 +258,18 @@ struct TaskDetailView: View
         .font(.subheadline)
     }
 
+    private func completeTask()
+    {
+        task.markCompleted()
+
+        do
+        {
+            try modelContext.save()
+        }
+        catch
+        {}
+    }
+
     private func formattedDate(_ date: Date?) -> String
     {
         guard let date else
@@ -240,7 +304,7 @@ struct TaskDetailView: View
 {
     NavigationStack
     {
-        TaskDetailView(task: .completedSample)
+        TaskDetailView(task: .sample)
     }
     .sampleDataContainer()
 }
