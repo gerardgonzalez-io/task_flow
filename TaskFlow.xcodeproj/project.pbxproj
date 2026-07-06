@@ -21,6 +21,7 @@
 		FD2E1FC52FFC16A90099C118 /* TaskPriority.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD2E1FC42FFC16A90099C118 /* TaskPriority.swift */; };
 		FD2E1FC72FFC16AB0099C118 /* TaskSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD2E1FC62FFC16AB0099C118 /* TaskSource.swift */; };
 		FD2E1FC92FFC1A5F0099C118 /* TaskEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD2E1FC82FFC1A5F0099C118 /* TaskEntryView.swift */; };
+		FD2E20022FFC21CC0099C118 /* TaskEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD2E20012FFC21CC0099C118 /* TaskEditView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -58,6 +59,7 @@
 		FD2E1FC42FFC16A90099C118 /* TaskPriority.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskPriority.swift; sourceTree = "<group>"; };
 		FD2E1FC62FFC16AB0099C118 /* TaskSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskSource.swift; sourceTree = "<group>"; };
 		FD2E1FC82FFC1A5F0099C118 /* TaskEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskEntryView.swift; sourceTree = "<group>"; };
+		FD2E20012FFC21CC0099C118 /* TaskEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskEditView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -160,6 +162,7 @@
 				FD2E1FA92FFBF2C30099C118 /* TaskListView.swift */,
 				FD2E1FC02FFC15BF0099C118 /* TaskDetailView.swift */,
 				FD2E1FC82FFC1A5F0099C118 /* TaskEntryView.swift */,
+				FD2E20012FFC21CC0099C118 /* TaskEditView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -307,6 +310,7 @@
 				FD2E1FC92FFC1A5F0099C118 /* TaskEntryView.swift in Sources */,
 				FD2E1FC12FFC15BF0099C118 /* TaskDetailView.swift in Sources */,
 				FD2E1FC32FFC16A90099C118 /* TaskStatus.swift in Sources */,
+				FD2E20022FFC21CC0099C118 /* TaskEditView.swift in Sources */,
 				FD2E1FAD2FFBF2C30099C118 /* TaskFlowApp.swift in Sources */,
 				FD2E1FBB2FFBF3650099C118 /* Documentation.docc in Sources */,
 				FD2E1FAE2FFBF2C30099C118 /* TaskListView.swift in Sources */,

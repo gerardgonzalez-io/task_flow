@@ -11,6 +11,7 @@ import SwiftUI
 struct TaskDetailView: View
 {
     @Environment(\.modelContext) private var modelContext
+    @State private var isPresentingEdit = false
 
     let task: TaskItem
 
@@ -33,20 +34,24 @@ struct TaskDetailView: View
         .navigationBarTitleDisplayMode(.inline)
         .toolbar
         {
-            if task.status != .completed
+            ToolbarItem(placement: .topBarTrailing)
             {
-                ToolbarItem(placement: .topBarTrailing)
+                Button
                 {
-                    Button
-                    {
-                        completeTask()
-                    }
-                    label:
-                    {
-                        Image(systemName: "checkmark.circle")
-                    }
-                    .accessibilityLabel("Complete Task")
+                    isPresentingEdit = true
                 }
+                label:
+                {
+                    Image(systemName: "square.and.pencil")
+                }
+                .accessibilityLabel("Edit Task")
+            }
+        }
+        .sheet(isPresented: $isPresentingEdit)
+        {
+            NavigationStack
+            {
+                TaskEditView(task: task)
             }
         }
     }
